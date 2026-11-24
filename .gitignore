@@ -73,3 +73,10 @@ Thumbs.db
 # Output files
 analysis_results.json
 output.txt
+Labfiles/02-agent-custom-tools/Python/.env
+Labfiles/01-build-agent-portal-and-vscode/Python/.env.example
+Labfiles/01-build-agent-portal-and-vscode/Python/.env.example
+Labfiles/01-build-agent-portal-and-vscode/Python/.env.example
+Labfiles/03-mcp-integration/Python/.env
+Labfiles/03-mcp-integration/Python/.env
+Labfiles/03-mcp-integration/Python/.env
